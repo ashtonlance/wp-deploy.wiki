@@ -1,4 +1,4 @@
-wp-deploy is pretty strict about how you develop your WordPress site, and this will likely differ to how you already work. This page is dedicated to explaining how and why to work within this framework.
+wp-deploy is pretty strict about how you develop with WordPress and git, and this will likely differ to how you already work. This page is dedicated to explaining how and why to work within this framework.
 
 ## WordPress core
 
