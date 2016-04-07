@@ -7,7 +7,7 @@ A guide on how to work with a wp-deploy project
 This guide is broken down into the following areas:
 
 - [WordPress as a submodule](#wordpress-as-a-submodule)
-- [Updating WordPress & plugins]()
+- [Updating WordPress & plugins](#updateing-wordpress-plugins)
 - [Available commands]()
 
 ## WordPress as a submodule
