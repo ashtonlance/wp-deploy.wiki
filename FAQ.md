@@ -76,3 +76,14 @@ You need to setup your `database.yml`. Take a look at our [[ Installation ]] gui
 ### wp stderr: Error: Can’t select database
 
 wpdeploy cannot connect to your database in order to install WordPress. Take a look at our [[ Installation ]] guide under the section of Database Config.
+
+
+### wp stderr: Error: This does not seem to be a WordPress install.
+
+You've probably not downloaded the WordPress submodule. Go into Command line and run the following:
+
+```sh
+git submodule add -b 4.2-branch https://github.com/WordPress/WordPress.git wordpress
+```
+
+Where 4.2-branch is the latest branch of WordPress.
