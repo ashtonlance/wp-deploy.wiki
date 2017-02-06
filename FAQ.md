@@ -87,3 +87,23 @@ git submodule add -b 4.2-branch https://github.com/WordPress/WordPress.git wordp
 ```
 
 Where 4.2-branch is the latest branch of WordPress.
+
+### Permission denied (publickey)
+
+Make sure you have SSH access from your local machine to your Github account, you can test this by:
+
+```
+$ ssh git@github.com
+```
+
+and make sure you have SSH access from your local machine to the server, i.e.
+
+```
+$ ssh user@ipaddress
+```
+
+Once you have this, make sure to add your private key to your authentication agent.
+
+```
+$ ssh-add -K ~/.ssh/id_rsa
+```
