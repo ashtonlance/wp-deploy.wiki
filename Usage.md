@@ -44,6 +44,8 @@ $ git commit -m "Update WordPress to version X.X.X"
 
 If you push this to your remote repository and then push to an environment you'll see it take effect there too.
 
+> NOTE: Occasionally you may run into problems with the cached `repo` folder on your environment conflicts with the changes you're looking to do, [as described in this issue](https://github.com/Mixd/wp-deploy/issues/127). If this happens, try running the `cache:repo:purge` command to flush your repo folder.
+
 ### Plugins
 
 Plugins however, are done in the normal way – the admin area. Log into WordPress, update your plugins and then commit your changes to Git.
