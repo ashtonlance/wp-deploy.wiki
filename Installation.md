@@ -84,13 +84,13 @@ These are used for the WordPress installation:
 These are some others used by Capistrano:
 
 - `application`: The name of the temporary folder used by Capistrano when deploying the website.
-- `repo_url`: The SSH URL of the remote repository. Capistrano uses this to clone the repository onto the server.
+- `repo_url`: The SSH URL of the remote repository. Capistrano uses this to clone the repository onto the server. (You should *not* point your vhosts to this URL).
 
 #### Step 7 - Environment config
 
 Lets now setup our server details now. Within `config/deploy/` you'll find two files for the environments we have to work with by default (You can add more). Go onto each of these and enter the following information:
 
-- `stage_url`: This is the URL of what the website will be under in that environment. This should always have the HTTP protocol (http://site.com, https://site.com, etc etc). You'll need to make sure your vhosts on the server are setup for this URL.
+- `stage_url`: This is the URL of what the website will be under in that environment. This should always have the HTTP protocol (http://site.com, https://site.com, etc etc). You'll need to make sure your vhosts on the server are setup for this URL, followed by the `current` directory.
 - `server`: The IP address of the server to connect to via SSH. Each environment can be on a different server, think staging server vs production server, keeping things nice and compartmentalized.
 - `user`: The SSH server you'll be using to connect.
 - `deploy_to`: The folder on your server where the site will reside.
