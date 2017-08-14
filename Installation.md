@@ -6,8 +6,8 @@ A guide on getting setup with wp-deploy
 
 This guide is broken down into two very similar, yet slightly different sections. Please refer to the section you require below:
 
-- [Creating a new wp-deploy site](#Creating-a-new-wp-deploy-site)
-- [Working with an existing wp-deploy site](#Working-with-an-existing-wp-deploy-site)
+- [Creating a new wp-deploy site](#creating-a-new-wp-deploy-site)
+- [Working with an existing wp-deploy site](#working-with-an-existing-wp-deploy-site)
 
 ## Creating a new wp-deploy site
 
