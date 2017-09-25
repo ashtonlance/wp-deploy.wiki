@@ -116,6 +116,15 @@ To go about setting this up, go to `config/slack.rb` and input the following:
 - `slack_channel`: The channel to show the notifications in. Must be prefixed with a '#' symbol. i.e. `#general`. At Mixd, we have separate channels for all our clients, i.e. `#work_coolcompany`, `#work_uncoolcompany`, this keeps all notifications relevant to that channel only.
 - `slack_emoji`: What emoji you'd like the notification to show. When in Slack, click to select an emoji and when you hover over each of them you'll see the code needed. i.e. `:stuck_out_tongue:`, `:poop:`. This works with any custom emojis you have setup for your team.
 
+Slack disabled by default, to enable it you nee to:
+1. Add this `gem 'capistrano-slackify'` in `Gemfile`
+2. Add this `require 'capistrano/slackify'` in `Capfile`
+3. Add this `require './config/slack'` in `config/deploy.rb`
+4. And finally use this command to install dependancy
+```sh
+$ bundle install
+```
+
 #### Step 9 - Local install
 
 We're ready to go! Run the following to set the site up locally:
