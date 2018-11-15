@@ -28,13 +28,9 @@ Our Usage guide covers this under the section entitled: Updating WordPress & Plu
 
 Unfortunately we don't as we've never had to work with it for a wp-deploy site. If you'd like to try and support this then feel free, we'd love to test it with you!
 
-### When I create a new project the version of WordPress is always out of date.
-
-This is because of the `config/prepare.sh` bash script that we use to create a new instance of WordPress, at the moment it manually sets the branch for the WordPress submodule.
-
 ### I've set up a new project locally but I'm getting a blank screen
 
-wpdeploy doesn't come with a theme by default. Go into `content/themes` and add your theme from there. You'll then need to go to your admin area: `http://SITEURL/wordpress/wp-admin` to assign it.
+wp-deploy doesn't come with a theme by default. Go into `content/themes` and add your theme from there. You'll then need to go to your admin area: `http://SITEURL/wordpress/wp-admin` to assign it.
 
 ### I'm seeing the Apache screen on my remote environment
 
@@ -77,16 +73,13 @@ You need to setup your `database.yml`. Take a look at our [[ Installation ]] gui
 
 wpdeploy cannot connect to your database in order to install WordPress. Take a look at our [[ Installation ]] guide under the section of Database Config.
 
-
 ### wp stderr: Error: This does not seem to be a WordPress install.
 
 You've probably not downloaded the WordPress submodule. Go into Command line and run the following:
 
 ```sh
-git submodule add -b 4.2-branch https://github.com/WordPress/WordPress.git wordpress
+git submodule update --init
 ```
-
-Where 4.2-branch is the latest branch of WordPress.
 
 ### Permission denied (publickey)
 
