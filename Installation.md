@@ -161,17 +161,27 @@ We need to install the ruby gems that wp-deploy comes bundled with. To do that, 
 $ bundle install --path=.
 ```
 
-#### Step 3 - Getting local URL
+#### Step 3 - Setup the configuration files
+
+We need to set up the configuration files. To do that, run this command:
+
+```sh
+$ ./setup.sh
+```
+
+This will create a copy of the database.example.yml, config.example.rb, production.example.rb and staging.example.rb ready for you to edit. *Please ensure these the newly created files are included within your `.gitignore`*
+
+#### Step 4 - Getting local URL
 
 Go into the `config/deploy.rb` file and find the reference to `wp_localurl`. This is the URL you'll need to setup your local vhosts to. As there can be multiple developers working on a project, make sure to keep this consistent otherwise you'll need to keep overriding this everytime you want to do anything.
 
-#### Step 4 - Database config
+#### Step 5 - Database config
 
 Next one is the database details. You'll need to make sure that you have a database locally, as well as for each of your other environments.
 
 You'll see a file called `config/database.example.yml`, duplicate that and rename it to `database.yml`. This is not stored in Git as it will contain your database details. Within that file, add in your database info and jobs a good un'.
 
-#### Step 5 - Local install
+#### Step 6 - Local install
 
 We're ready to go! Run the following to set the site up locally:
 
