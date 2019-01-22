@@ -97,13 +97,11 @@ Lets now setup our server details now. Within `config/deploy/` you'll find two f
 - `user`: The SSH server you'll be using to connect.
 - `deploy_to`: The folder on your server where the site will reside.
 
-Those files are registered into Git so you'll want to commit those. Something like 'Setting up environment config' should do the trick.
-
 #### Step 8 - Database config
 
 Next one is the database details. You'll need to make sure that you have a database locally, as well as for each of your other environments.
 
-You'll see a file called `config/database.example.yml`, duplicate that and rename it to `database.yml`. This is not stored in Git as it will contain your database details. Within that file, add in your database info and jobs a good un'.
+You'll see a file called `database.yml`. This is not stored in Git as it will contain your database details. Within that file, add in your database info and jobs a good un'.
 
 #### Step 8.5 - Slack integration (optional)
 
