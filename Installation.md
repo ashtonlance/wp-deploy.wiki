@@ -22,7 +22,7 @@ First of all, create a new **empty** repository (This means no gitignore or lice
 We now need to clone down wp-deploy locally into a directory which will be the name for our new project and `cd` into it. Here's how you do that in Terminal:
 
 ```sh
-$ git clone git@github.com:Mixd/wp-deploy.git <NEW PROJECT DOMAIN> ; cd <NEW PROJECT DOMAIN>
+$ git clone git@github.com:Mixd/wp-deploy.git <NEW PROJECT DOMAIN> ; cd $_
 ```
 
 #### Step 3 - Install dependencies
